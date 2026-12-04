@@ -1,4 +1,6 @@
-*.txt
+Support
+
+log*.txt
 
 # User-specific files
 *.rsuser

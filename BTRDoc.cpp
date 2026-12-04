@@ -16826,6 +16826,11 @@ void CBTRDoc:: SetPlasmaTarget() //init plasma object
 
 	Ymin = TorCentreY; //AreaHorMin
 	Ymax = TorCentreY + FWRmax; //AreaHorMax;
+	if (TorCentreY > 0) 
+	{
+		Ymin = TorCentreY - FWRmax;
+		Ymax = TorCentreY;
+	}
 	Zmin = FWZmin; //AreaVertMin;
 	Zmax = FWZmax;
 /*
